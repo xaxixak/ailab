@@ -1,10 +1,4 @@
-export type Category =
-  | 'chat'
-  | 'code'
-  | 'writing'
-  | 'image'
-  | 'analysis'
-  | 'other';
+export type Category = 'chat' | 'code' | 'writing' | 'image' | 'analysis' | 'other';
 
 export interface Prompt {
   id: string;

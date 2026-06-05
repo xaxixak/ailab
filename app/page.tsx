@@ -49,11 +49,7 @@ export default function Home() {
   function handleSave(data: Omit<Prompt, 'id' | 'createdAt' | 'updatedAt'>) {
     if (editingPrompt) {
       setPrompts((prev) =>
-        prev.map((p) =>
-          p.id === editingPrompt.id
-            ? { ...p, ...data, updatedAt: Date.now() }
-            : p
-        )
+        prev.map((p) => (p.id === editingPrompt.id ? { ...p, ...data, updatedAt: Date.now() } : p))
       );
     } else {
       setPrompts((prev) => [createPrompt(data), ...prev]);
@@ -162,8 +158,7 @@ export default function Home() {
       <footer className="mt-12 pt-6 border-t border-gray-100 text-center text-xs text-gray-400">
         {mounted && (
           <p>
-            {prompts.length} prompt{prompts.length !== 1 ? 's' : ''} saved
-            locally
+            {prompts.length} prompt{prompts.length !== 1 ? 's' : ''} saved locally
           </p>
         )}
       </footer>

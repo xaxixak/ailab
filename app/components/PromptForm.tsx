@@ -3,14 +3,7 @@
 import { useState } from 'react';
 import { Prompt, Category } from '@/lib/types';
 
-const CATEGORIES: Category[] = [
-  'chat',
-  'code',
-  'writing',
-  'image',
-  'analysis',
-  'other',
-];
+const CATEGORIES: Category[] = ['chat', 'code', 'writing', 'image', 'analysis', 'other'];
 
 interface Props {
   initial?: Prompt;
@@ -21,9 +14,7 @@ interface Props {
 export default function PromptForm({ initial, onSave, onCancel }: Props) {
   const [title, setTitle] = useState(initial?.title ?? '');
   const [content, setContent] = useState(initial?.content ?? '');
-  const [category, setCategory] = useState<Category>(
-    initial?.category ?? 'chat'
-  );
+  const [category, setCategory] = useState<Category>(initial?.category ?? 'chat');
   const [tagInput, setTagInput] = useState(initial?.tags.join(', ') ?? '');
   const [error, setError] = useState('');
 

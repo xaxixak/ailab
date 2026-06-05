@@ -17,9 +17,7 @@ export function savePrompts(prompts: Prompt[]): void {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(prompts));
 }
 
-export function createPrompt(
-  data: Omit<Prompt, 'id' | 'createdAt' | 'updatedAt'>
-): Prompt {
+export function createPrompt(data: Omit<Prompt, 'id' | 'createdAt' | 'updatedAt'>): Prompt {
   const now = Date.now();
   return {
     ...data,
