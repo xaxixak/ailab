@@ -1,31 +1,41 @@
 {
-  "name": "app",
+  "name": "ailab",
   "version": "0.1.0",
   "private": true,
-  "description": "Core application",
-  "main": "dist/index.js",
+  "description": "Ailab — AI Prompt Library",
   "scripts": {
-    "build": "tsc",
-    "start": "node dist/index.js",
-    "dev": "ts-node src/index.ts",
-    "lint": "eslint . --ext .ts",
-    "lint:fix": "eslint . --ext .ts --fix",
+    "build": "next build",
+    "start": "next start",
+    "dev": "next dev",
+    "lint": "next lint",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.0",
+    "@types/react": "^18.3.30",
+    "@types/react-dom": "^18.3.7",
     "@typescript-eslint/eslint-plugin": "^7.0.0",
     "@typescript-eslint/parser": "^7.0.0",
+    "autoprefixer": "^10.5.0",
     "eslint": "^8.57.0",
+    "eslint-config-next": "^14.2.35",
     "eslint-config-prettier": "^9.1.0",
+    "postcss": "^8.5.15",
     "prettier": "^3.2.0",
+    "tailwindcss": "^3.4.19",
     "ts-node": "^10.9.0",
     "typescript": "^5.4.0",
     "vitest": "^4.1.8"
   },
   "engines": {
     "node": ">=20"
+  },
+  "dependencies": {
+    "next": "^14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   }
 }
