@@ -34,10 +34,10 @@ PostgreSQL is the most complete open-source relational database. Supabase provid
 
 ### Hosting & Deployment
 
-| Component | Platform  | Initial Tier        | Next Paid Tier    |
-|-----------|-----------|---------------------|-------------------|
-| Web app   | Vercel    | Hobby — $0/month    | Pro — $20/month   |
-| Database  | Supabase  | Free — $0/month     | Pro — $25/month   |
+| Component | Platform | Initial Tier     | Next Paid Tier  |
+| --------- | -------- | ---------------- | --------------- |
+| Web app   | Vercel   | Hobby — $0/month | Pro — $20/month |
+| Database  | Supabase | Free — $0/month  | Pro — $25/month |
 
 Vercel is purpose-built for Next.js (same company), enables zero-config GitHub deployments, and generates per-PR preview URLs. Supabase free tier covers MVP usage up to ~500 MB data. **Alternatives:** Railway/Render — good for custom server requirements; AWS — powerful but high operational overhead for an early team; revisit at scale.
 
@@ -45,11 +45,11 @@ Vercel is purpose-built for Next.js (same company), enables zero-config GitHub d
 
 ## Cost Projection
 
-| Stage                  | Monthly Cost | Notes                                 |
-|------------------------|-------------|---------------------------------------|
-| MVP (< 1k MAU)        | $0          | Both free tiers                       |
-| Growth (1k–10k MAU)   | ~$45        | Vercel Pro + Supabase Pro             |
-| Scale (10k+ MAU)      | TBD         | Re-evaluate; custom infra may be needed |
+| Stage               | Monthly Cost | Notes                                   |
+| ------------------- | ------------ | --------------------------------------- |
+| MVP (< 1k MAU)      | $0           | Both free tiers                         |
+| Growth (1k–10k MAU) | ~$45         | Vercel Pro + Supabase Pro               |
+| Scale (10k+ MAU)    | TBD          | Re-evaluate; custom infra may be needed |
 
 Initial costs are $0/month — below the $50/month CEO approval threshold. First paid tier (~$45/month) also remains below the threshold. Any future infrastructure change above $50/month will require CEO sign-off before commitment.
 
